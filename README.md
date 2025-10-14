@@ -3,7 +3,7 @@
 ### Here's my home!
 
 - 🖊 ECUST Undergraduate, Computer Science, 2024-2028
-- 📫 Contact me by email: yuzh0816@gmail.com
+- 📫 Contact me by email: yuzh@mail.ecust.edu.cn / yuzh0816@gmail.com
 - 📃 Focusing on Reinforcement Learning + LLM
 
 ## Representitive works
