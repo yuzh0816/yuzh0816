@@ -2,8 +2,8 @@
 
 ### Here's my home!
 
-- **Undergraduate @ ECUST**, Computer Science (2024.09 – present)
-- **Harness Intern @ OpenMOSS | Fudan NLP** (2026.08 – present)
+- **Undergraduate @ECUST**, Computer Science (2024.09 – present)
+- **Harness @OpenMOSS | Fudan NLP, SII** (2026.08 – present)
 - **Focus**: Agent · Large Language Models · Reinforcement Learning
 - **Email**: [yuzh@mail.ecust.edu.cn](mailto:yuzh@mail.ecust.edu.cn) / [yuzh0816@gmail.com](mailto:yuzh0816@gmail.com)
 
